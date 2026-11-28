@@ -1,6 +1,6 @@
 # Hollow Clock
 
-Status: Completed electromechanical project
+Status: Completed
 
 I built shiura's [Hollow Clock V](https://www.instructables.com/Hollow-Clock-V/) using the published print files and instructions, a Waveshare RP2040 Zero board, a stepper motor, and a stepper driver.
 
